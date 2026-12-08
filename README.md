@@ -55,8 +55,8 @@ needs to be confirmed and to be completed!
 
 
 ESP-WROOM-32
-|Pin| Signal               |
-|---|:---------------------|
+|Pin| Signal |
+|---|:-------|
 |1  | GND |
 |2  | 3V3 |
 |3  |     |
@@ -70,31 +70,31 @@ ESP-WROOM-32
 |11 | SMSC_RXD1/MODE1 |
 |12 | SMSC_CRS_DV |
 |13 | (blue Status-LED via driver?) |
-|14 |                               |
-|15 |                               |
-|16 |                               |
-|17 |                               |
-|18 |                               |
-|19 |                               |
-|20 |                               |
-|21 |                               |
-|22 |                               |
+|14 |    |
+|15 |    |
+|16 |    |
+|17 |    |
+|18 |    |
+|19 |    |
+|20 |    |
+|21 |    |
+|22 |    |
 |23 | (red Status-LED via driver?)  |
-|24 |                               |
-|25 |                               |
+|24 |    |
+|25 |    |
 |26 | SX_MISO |
 |27 | SX_SCK |
 |28 | SX_NSS |
 |29 | SX_MOSI |
 |30 | SMSC_MDIO |
-|31 |                               |
-|32 |                               |
-|33 |                               |
-|34 |                               |
-|35 |                               |
-|36 |                               |
-|37 | SMSC_MDC                      |
-|38 |                               |
+|31 |    |
+|32 |    |
+|33 |    |
+|34 |    |
+|35 |    |
+|36 |    |
+|37 | SMSC_MDC |
+|38 |    |
 
 Pinheader 2,54mm
 ```
@@ -107,7 +107,7 @@ Pinheader 2,54mm
 () SX_NSS   () SX_MOSI
 ```
 
- Pinheader 1,27mm ESP-32
+ Pinheader 1,27mm next to ESP-WROOM-32
 ```
 [] 3V3      () ESP32_13 (blaue Status-LED?)
 () GND      () ESP32_16
@@ -116,7 +116,7 @@ Pinheader 2,54mm
 () GND      () ESP32_3
 ```
 
-Pinheader 1,27mm SMSC
+Pinheader 1,27mm next to SMSC8720A
 ```
 [] 3V3      () ESP32_2
 () ESP32_35 () ?
