@@ -98,32 +98,36 @@ ESP-WROOM-32
 
 Pinheader 2,54mm
 ```
-[] SX_DIO0  () SX_Reset
-() SX_DIO3  () SX_DIO1
-() SX_DIO4  () SX_DIO2
-() GND      () SX_DIO5
-() 3V3      () SX_SCK
-() GND      () SX_MISO
-() SX_NSS   () SX_MOSI
+[1] SX_DIO0  (2) SX_Reset
+(3) SX_DIO3  (4) SX_DIO1
+(5) SX_DIO4  (6) SX_DIO2
+(7) GND      (8) SX_DIO5
+(9) 3V3      (10) SX_SCK
+(11) GND     (12) SX_MISO
+(13) SX_NSS  (14) SX_MOSI
 ```
 
  Pinheader 1,27mm next to ESP-WROOM-32
 ```
-[] 3V3      () ESP32_13 (blue Status-LED via driver?)
-() GND      () ESP32_16
-() GND      () ESP32_23 (red Status-LED via driver?)
-() ?        () ESP32_14
-() GND      () ESP32_3
+[1] 3V3      (2) ESP32_13 (blue Status-LED via driver?)
+(3) GND      (4) ESP32_16
+(5) GND      (6) ESP32_23 (red Status-LED via driver?)
+(7) ?        (8) ESP32_14
+(9) GND      (10) ESP32_3
 ```
 
-Pinheader 1,27mm next to SMSC8720A
+Pinheader 1,27mm next to SMSC8720A (ESP32 programming port)
 ```
-[] 3V3      () ESP32_2
-() ESP32_35 () ?
-() ?        () ?
-() ESP32_34 () ?
-() ESP32_38 () ESP32_38
+[1] 3V3           (2) 3V3
+(3) ESP32_35_TXD0 (4) ?
+(5) ?             (6) nc
+(7) ESP32_34_RXD0 (8) ?
+(9) GND           (10) GND
 ```
+Next to this pinheader is an SOT363. This seems to be an onsemi MBT3904DW1T1.
+A sketch of what I could find out:
+![ESP32_programming_pinheader_sketch](https://github.com/DeVermoeideRaaf/Innogy_A4901/blob/main/resources/innogyA4901_Boot-EN_Signalerzeugung.jpg "ESP32 Boot and EN signal generation")<br>
+
 
 # Firmware
 
