@@ -55,7 +55,7 @@ need to be confirmed and to be completed!
 
 
 ESP-WROOM-32
-|Pin| Function | Signal |
+|Pin| Function | connected to |
 |---|:---------|:-------|
 |1  | GND | GND |
 |2  | 3V3 |3V3 |
