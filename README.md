@@ -130,6 +130,42 @@ Pinheader 1,27mm next to SMSC8720A
 Yes, there is firmware ;-) 
 After the first start my box loaded a firmware file via ethernet. A wireshark log exists. The network address for the firmware file can be extracted. But for legal reasons I will not provide the wireshark log file nor the firmware file.
 
+For the firmware file I have binwalk gives me:
+```
+$ binwalk iONAboxFirmwareFile.bin 
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+0             0x0             ESP Image (ESP32): segment count: 7, flash mode: DIO, flash speed: 40MHz, flash size: 4MB, entry address: 0x40081138, hash: sha256
+18528         0x4860          PEM certificate
+20432         0x4FD0          PEM certificate
+22371         0x5763          PEM certificate
+23161         0x5A79          PEM certificate
+46226         0xB492          AU audio data, 22304 sample rate, 673539113 channels
+62198         0xF2F6          Unix path: /home/svc_jenkins/jenkins-node/workspace/Embedded/LowCostEmbeddedGateway/Samba_Deliverables/lemonbeat_v2/lb_sambagw/src/esp32/gp
+65503         0xFFDF          Unix path: /home/svc_jenkins/jenkins-node/workspace/Embedded/LowCostEmbeddedGateway/Samba_Deliverables/lemonbeat_v2/lb_lemonbeat/src/lb_cry
+66146         0x10262         Ubiquiti partition header, header size: 56 bytes, name: "PARTNER_INF", base address: 0x00005449, data size: 0 bytes
+66700         0x1048C         Ubiquiti partition header, header size: 56 bytes, name: "PARTNER_INFO", base address: 0x00005449, data size: 0 bytes
+69665         0x11021         Unix path: /home/svc_jenkins/jenkins-node/workspace/Embedded/LowCostEmbeddedGateway/Samba_Deliverables/lemonbeat_v2/lb_lemonbeat/src/lb_dev
+70415         0x1130F         Unix path: /home/svc_jenkins/jenkins-node/workspace/Embedded/LowCostEmbeddedGateway/Samba_Deliverables/lemonbeat_v2/lb_lemonbeat/src/lb_not
+71716         0x11824         Unix path: /home/svc_jenkins/jenkins-node/workspace/Embedded/LowCostEmbeddedGateway/Samba_Deliverables/lemonbeat_v2/lb_radio/src/lb_device_
+73096         0x11D88         Unix path: /home/svc_jenkins/jenkins-node/workspace/Embedded/LowCostEmbeddedGateway/Samba_Deliverables/lemonbeat_v2/lb_persist/src/lb_persi
+74444         0x122CC         Unix path: /home/svc_jenkins/jenkins-node/workspace/Embedded/LowCostEmbeddedGateway/Samba_Deliverables/lemonbeat_v2/lb_syslayer/freertos/cr
+76523         0x12AEB         Unix path: /home/svc_jenkins/jenkins-node/workspace/Embedded/LowCostEmbeddedGateway/Samba_Deliverables/lemonbeat_v2/lb_lemonbeat/src/lb_wor
+76834         0x12C22         Unix path: /home/svc_jenkins/jenkins-node/workspace/Embedded/LowCostEmbeddedGateway/Samba_Deliverables/lemonbeat_v2/lb_lemonbeat/src/worker
+93244         0x16C3C         Unix path: /home/svc_jenkins/jenkins-node/workspace/Embedded/LowCostEmbeddedGateway/Samba_Deliverables/lemonbeat_v2/lb_radio/src/esp32/lb_p
+97104         0x17B50         Unix path: /home/svc_jenkins/jenkins-node/workspace/Embedded/LowCostEmbeddedGateway/Samba_Deliverables/lemonbeat_v2/lb_radio/src/mac/lb_rad
+101547        0x18CAB         Unix path: /home/svc_jenkins/jenkins-node/workspace/Embedded/LowCostEmbeddedGateway/Samba_Deliverables/lemonbeat_v2/lb_radio/src/mac/lb_rad
+118425        0x1CE99         PEM certificate
+120810        0x1D7EA         PEM RSA private key
+120871        0x1D827         PEM EC private key
+120928        0x1D860         PEM PKCS#8 private key
+124336        0x1E5B0         SHA256 hash constants, little endian
+141436        0x2287C         AES Inverse S-Box
+```
+Nothing unexpected.
+
+
 # Links
 
 * [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet)
