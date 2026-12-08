@@ -19,7 +19,7 @@ This is the bottom side of the PCB. A photo with high resolution can be found [h
 
 # Connections
 
-needs to be confirmed and to be completed!
+need to be confirmed and to be completed!
 
 |SMSC8720A   | ESP32|
 |------------|-----:|
@@ -109,9 +109,9 @@ Pinheader 2,54mm
 
  Pinheader 1,27mm next to ESP-WROOM-32
 ```
-[] 3V3      () ESP32_13 (blaue Status-LED?)
+[] 3V3      () ESP32_13 (blue Status-LED via driver?)
 () GND      () ESP32_16
-() GND      () ESP32_23 (rote Status-LED?)
+() GND      () ESP32_23 (red Status-LED via driver?)
 () ?        () ESP32_14
 () GND      () ESP32_3
 ```
@@ -124,6 +124,11 @@ Pinheader 1,27mm next to SMSC8720A
 () ESP32_34 () ?
 () ESP32_38 () ESP32_38
 ```
+
+# Firmware
+
+Yes, there is firmware ;-) 
+After the first start my box loaded a firmware file via ethernet. A wireshark log exists. The network address for the firmware file can be extracted. But for legal reasons I will not provide the wireshark log file nor the firmware file.
 
 # Links
 
