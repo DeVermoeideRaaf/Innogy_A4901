@@ -60,7 +60,7 @@ ESP-WROOM-32
 |1  | GND | GND |
 |2  | 3V3 |3V3 |
 |3  | EN |     |
-|4  | SENSOR_VP | SX_DIO4 |
+|4  | SENSOR_VP | SX_DIO2 |
 |5  | SENSOR_VN | SX_DIO3 |
 |6  | IO34 | SX_DIO0 |
 |7  | IO35 | SX_DIO1 |
