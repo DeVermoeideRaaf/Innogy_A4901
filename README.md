@@ -13,7 +13,7 @@ This is the bottom side of the PCB. A photo with high resolution can be found [h
 # Chips
 
 * ESP-WROOM-32 - the brain
-* SX1272 - Long Range, Low Power RF Transceiver with LoRa® Technology made by Semtech
+* SX1272 - Long Range, Low Power RF Transceiver with LoRa® Technology made by Semtech, 868 MHz as stated by the user guide
 * SMSC8720A - Full-Featured 10/100 Ethernet Transceiver by Microchip Technology
 
 
