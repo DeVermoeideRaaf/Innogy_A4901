@@ -119,9 +119,9 @@ Pinheader 2,54mm
 Pinheader 1,27mm next to SMSC8720A (ESP32 programming port)
 ```
 [1] 3V3           (2) 3V3
-(3) ESP32_35_TXD0 (4) ?
-(5) ?             (6) nc
-(7) ESP32_34_RXD0 (8) ?
+(3) ESP32_35_TXD0 (4) connect to 3V3 for 'Download Boot' mode
+(5) nc            (6) nc
+(7) ESP32_34_RXD0 (8) connect to GND for 'Download Boot' mode
 (9) GND           (10) GND
 ```
 Next to this pinheader is an SOT363. This seems to be an onsemi MBT3904DW1T1.
