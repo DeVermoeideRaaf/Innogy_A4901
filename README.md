@@ -134,7 +134,7 @@ A sketch of what I could find out:
 Yes, there is firmware ;-) 
 After the first start my box loaded a firmware file via ethernet. A wireshark log exists. The network address for the firmware file can be extracted. But for legal reasons I will not provide the wireshark log file nor the firmware file.
 
-For the firmware file I have binwalk gives me:
+For the firmware file binwalk gives me:
 ```
 $ binwalk iONAboxFirmwareFile.bin 
 
