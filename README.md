@@ -57,44 +57,44 @@ need to be confirmed and to be completed!
 ESP-WROOM-32
 |Pin| Function | Signal |
 |---|:---------|:-------|
-|1  |  | GND |
-|2  |  |3V3 |
-|3  |  |     |
-|4  |  | SX_DIO4 |
-|5  |  | SX_DIO3 |
-|6  |  | SX_DIO0 |
-|7  |  | SX_DIO1 |
-|8  |  |     |
-|9  |  | SX_Reset |
-|10 |  | SMSC_RXD0/MODE0 |
-|11 |  | SMSC_RXD1/MODE1 |
-|12 |  | SMSC_CRS_DV |
-|13 |  | (blue Status-LED via driver?) |
-|14 |  |    |
-|15 |  |    |
-|16 |  |    |
-|17 |  |    |
-|18 |  |    |
-|19 |  |    |
-|20 |  |    |
-|21 |  |    |
-|22 |  |    |
-|23 |  | (red Status-LED via driver?)  |
-|24 |  |    |
-|25 |  |    |
-|26 |  | SX_MISO |
-|27 |  | SX_SCK |
-|28 |  | SX_NSS |
-|29 |  | SX_MOSI |
-|30 |  | SMSC_MDIO |
-|31 |  |    |
-|32 |  |    |
-|33 |  |    |
-|34 |  |    |
-|35 |  |    |
-|36 |  |    |
-|37 |  | SMSC_MDC |
-|38 |  |    |
+|1  | GND | GND |
+|2  | 3V3 |3V3 |
+|3  | EN |     |
+|4  | SENSOR_VP | SX_DIO4 |
+|5  | SENSOR_VN | SX_DIO3 |
+|6  | IO34 | SX_DIO0 |
+|7  | IO35 | SX_DIO1 |
+|8  | IO32 |     |
+|9  | IO33 | SX_Reset |
+|10 | IO25 | SMSC_RXD0/MODE0 |
+|11 | IO26 | SMSC_RXD1/MODE1 |
+|12 | IO27 | SMSC_CRS_DV |
+|13 | IO14 | (blue Status-LED via driver?) |
+|14 | IO12 |    |
+|15 | GND |    |
+|16 | IO13 |    |
+|17 | SHD/SD2 |    |
+|18 | SWP/SD3 |    |
+|19 | SCS/CMD |    |
+|20 | SCK/CLK |    |
+|21 | SDO/SD0 |    |
+|22 | SDI/SD1 |    |
+|23 | IO15 | (red Status-LED via driver?)  |
+|24 | IO2 |    |
+|25 | IO0 |    |
+|26 | IO4 | SX_MISO |
+|27 | IO16 | SX_SCK |
+|28 | IO17 | SX_NSS |
+|29 | IO5 | SX_MOSI |
+|30 | IO18 | SMSC_MDIO |
+|31 | IO19 |    |
+|32 | NC |    |
+|33 | IO21 |    |
+|34 | RXD0 |    |
+|35 | TXD0 |    |
+|36 | IO22 |    |
+|37 | IO23 | SMSC_MDC |
+|38 | GND |    |
 
 Pinheader 2,54mm
 ```
